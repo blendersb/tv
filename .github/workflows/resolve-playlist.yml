@@ -1,0 +1,43 @@
+name: Resolve Playlist Every 30m
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Resolve playlist
+        env:
+          PLAYLIST_URL: ${{ vars.PLAYLIST_URL || 'https://premiumplugx.net/playlist.m3u' }}
+          OUTPUT_M3U: ./resolved-playlist.m3u
+          OUTPUT_REPORT: ./resolved-report.json
+          CONCURRENCY: "2"
+          DELAY_MS: "250"
+        run: node resolve-playlist.mjs
+
+      - name: Commit updated playlist if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resolved-playlist.m3u resolved-report.json
+          if git diff --staged --quiet; then
+            echo "No playlist changes to commit."
+          else
+            git commit -m "chore: refresh resolved playlist [skip ci]"
+            git push
+          fi
