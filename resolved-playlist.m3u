@@ -784,7 +784,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Taaza_TV_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5a088317377b561cb7a59bd566f54f20:d6bcfaba0625d92f4e5f4ec3f118a8f3,f92793584f6f5704ab84ff1c4a04740d:768b98a93e62ff1e1301a99591a500e2
-https://premiumplugx.net/stream?id=newsstateukup
+https://jiotvmblive.cdn.jio.com/bpk-tv/News_State_UK_UP_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="804" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Samachar_Plus.png" group-title="News",Samachar Plus
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -796,7 +796,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Samachar_Plus_MOB/WDVLive/index.mpd?__hdn
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=622f9df344bb5016aa61d2a0a5d1a39f:123e20264565400be90cd0b3c4f0e54b,eacd205fa1fe589b82a315d700ef1ccf:9ddb55ad44300237e48b281fb1328252
-https://premiumplugx.net/stream?id=hindikhabar
+https://jiotvmblive.cdn.jio.com/bpk-tv/Hindi_Khabar_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="831" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Living_India_News.png" group-title="News",Living India News
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -814,13 +814,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/MK_News_MOB/WDVLive/index.mpd?__hdnea__=s
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=24e966d87aed561fa6c87d5c69015a02:5e6a83db50a8c27d8b494ed7fb6eff3e,7e89deaef30352b2931d41b22d7c1c3d:46ee6eb7beacd3a6b4e1ddad61943d85
-https://premiumplugx.net/stream?id=newsindia24x7
+https://jiotvmblive.cdn.jio.com/bpk-tv/News_India_24_X_7_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="851" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SMBC_TV.png" group-title="News",SMBC TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8ebb84297cbe5c6d9ee15702017c25fe:19e98fe916ebb669d8bd54a43885dd59,633dbba7c8f45936aa2ea97601125c8b:c7fe32a6e8ff1fff5cb5776746d25e8c
-https://jiotvmblive.cdn.jio.com/bpk-tv/SMBC_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=smbctv
 #EXTINF:-1 tvg-id="855" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Total_TV.png" group-title="News",Total TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -838,7 +838,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Janta_TV_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=91602eb1607e5854881a19d1bc73e90c:85e36f60f8dbacf65fe99abd3176968c,da4db8531ee2532fbebee4ed23f72b5e:d0c8636f70fb55b4426cf850b724dc47
-https://jiotvmblive.cdn.jio.com/bpk-tv/News11_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=news11
 #EXTINF:-1 tvg-id="915" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Khabar_Fast.png" group-title="News",Khabar Fast
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -856,7 +856,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/TV_100_MOB/WDVLive/index.mpd?__hdnea__=st
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=40bfef5a07d8528e863a7d5412bae4e4:dbb6090ef1bf957b902145b2bf622ccd,67e238a707bd5b68b775caf1aa8c0ee5:8d775f5df4e0fb19ebd05332bb569e03
-https://jiotvmblive.cdn.jio.com/bpk-tv/Bhaarat_Samachar_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=bharatsamachar
 #EXTINF:-1 tvg-id="921" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Prime_News.png" group-title="News",Prime News
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -868,7 +868,7 @@ https://premiumplugx.net/stream?id=primenews
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=637fcb8d7ee05664ac84afe09f00107b:0f4cadcbf889ded6a4a2c7f93c5ea779,c8a4b45f690a5de4a28f0288dc17eff5:762ccd45020a5b303052dae5761e41ce
-https://jiotvmblive.cdn.jio.com/bpk-tv/First_India_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=firstindianews
 #EXTINF:-1 tvg-id="936" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_1_India.png" group-title="News",News 1 India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -880,7 +880,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/News_1_India_MOB/WDVLive/index.mpd?__hdne
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=48ecfc7b226c5f21a8f1787b3c810af6:48f2fd7d29ece083732224e13045655f,2fdee9b3645f5cdda4fff8464221f900:9b1968669c80246debac3de671b732a2
-https://jiotvmblive.cdn.jio.com/bpk-tv/INH_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=inh24x7
 #EXTINF:-1 tvg-id="958" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DNN.png" group-title="News",DNN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1590,7 +1590,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NDTV_Profit_MOB/WDVLive/index.mpd?__hdnea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3ca06adbad2756fa9eacbaff1a1ca5e0:afdc5420e1fa179400b31c63aedb5122,fd81d5fe3bf85ab58f4ca12c25213c71:1d3242db8ae6ee8eed04c1ecaa2920ad
-https://premiumplugx.net/stream?id=zeebusiness
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Business_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1497" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNBC_Bajar_NW18.png" group-title="Business News",CNBC Bazaar.
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -1600,7 +1600,7 @@ https://premiumplugx.net/stream?id=cnbcbazaar
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f688c2fe3ef95ea0a6545853f9b0952b:46486e2a3b3b0536a1071163baa8f006,d2bd94cf0f0c5d9f96a81d67ae9b86ea:f7bbee9435b15f7c5d75ccd743c4ac52
-https://premiumplugx.net/stream?id=etnowswadesh
+https://jiotvmblive.cdn.jio.com/bpk-tv/ET_Now_Swadesh_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="875" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Dsports_HD.png" group-title="Sports",Eurosport HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1612,25 +1612,25 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Dsports_HD_MOB/WDVLive/index.mpd?__hdnea_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4197a27f1c445f06a04a3616aa95b575:0345ef0f4815e7a99418c94c4adfcb52
-https://premiumplugx.net/stream?id=eurosport
+https://jiotvmblive.cdn.jio.com/bpk-tv/Dsports_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="889" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jio_Sports.png" group-title="Sports",Jio Sports HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=efebee7d002b5e519c5df02b191a2709:30fc4c79935da32b16aea1362e6b4892
-https://premiumplugx.net/stream?id=jiosportshd
+https://jiotvmblive.cdn.jio.com/bpk-tv/Jio_Sports_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1163" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jio_Esports_HD.png" group-title="Sports",JioGames HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c03220f00d3456b3beb3fe8e42e3372a:cb31a4cef100bdd98f7753397f88e7d7,c2b724834da355b59c73985819c7d596:a1689c6f90ff66fcd4e1faccfd38e48f
-https://premiumplugx.net/stream?id=jiogameshd
+https://jiotvmblive.cdn.jio.com/bpk-tv/Jio_Esports_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3011" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Lancs_TV_HD.png" group-title="Sports",Lancs TV HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ba6b1bf2d2995ee491d707d3cfaef6d5:e729f20ff6ba6fdbc53f072691d53811,6bb10186809e5ae3946589b894d02add:e5acef74e7376868a272b35d99d99ecf
-https://premiumplugx.net/stream?id=lancstvhd
+https://jiotvmblive.cdn.jio.com/bpk-tv/Lancs_TV_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="514" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_1.png" group-title="Sports",Sony Ten 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1648,13 +1648,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_2_MOB/WDVLive/index.mpd?__hdnea__=st=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=866ab9b1666951f0b38e3a17da3c6321:df2b8e45d0cb7ae20fdbaf880c7d432e,6b72299baa185c6182b723ea8dfb0a24:b050aca8673682ea8e78f4591f0d6272
-https://premiumplugx.net/stream?id=sonyten3hindi
+https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_3_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="525" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Six_SD.png" group-title="Sports",Sony Ten 5
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ef73f21dd2cf55bfac8e192a27e21ae5:00874c8c2ebb0d94ac1f315d28604968,6ad9110494f250b1b9965dc09d09fd3c:51c6b1d620ce6b0ff14319d11e623280
-https://premiumplugx.net/stream?id=sonyten5
+https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_Six_SD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="204" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Sports.png" group-title="Sports",DD Sports
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1672,7 +1672,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/MI_TV_MOB/WDVLive/index.mpd?__hdnea__=st=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=38fbdcd93f9f5d18a1f48b1f4a1c980f:0907c734e8d142ef896f779ddd76308d,525f062ce9ac54e18700af6f83bfe4cf:54c13f190e2b453ddcb8f8125f2a4e94
-https://premiumplugx.net/stream?id=bravetv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Brave_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2779" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Red_Bull_TV.png" group-title="Sports",Red Bull TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1690,7 +1690,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/AWSN_MOB/WDVLive/index.mpd?__hdnea__=st=1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=aa34cba834645104883a38b654331659:55aa0b2874b7cc6087e7af5a2d15d199,1cec9aeee6775a0084d7b1f3abb81b6c:b5ef7a5eb1ea5215702a10336fbabf4c
-https://premiumplugx.net/stream?id=pentatv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Penta_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3243" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Pickleball_Now.png" group-title="Sports",Pickleball Now
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1702,7 +1702,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Pickleball_Now_MOB/WDVLive/index.mpd?__hd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=897168fc6690543cadf23caa2f00e33f:baf41321e608eb1e8ee21c02073763f3,0d1436b363595b3d82e8bfffaf329129:2039fb35a04fbe8c42c242279fe6b1fc
-https://premiumplugx.net/stream?id=sonyten4tamil
+https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_4_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1775" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images//Ten_4_Telugu.png" group-title="Sports",Sony Ten 4 Telugu
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1714,19 +1714,19 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_4_Telugu_MOB/WDVLive/index.mpd?__hdne
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=be4867b7865a5a6497d1b4fd49b33228:23ec293e6fa70ceac1b77899b52992d6
-https://premiumplugx.net/stream?id=sonylivsports1
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_1_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3373" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_2.png" group-title="Sports",Sony LIV Sports 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ef24516ae38b50d18049343cd1cd998a:eb4810ec250a1795a0019dba7881ff45
-https://premiumplugx.net/stream?id=sonylivsports2
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_2_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3374" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_3.png" group-title="Sports",Sony LIV Sports 3
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3afa887864e6545aa006db21aeb39054:6b8cce271f3cd923d0df32d45b44f6df
-https://premiumplugx.net/stream?id=sonylivsports3
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_3_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3397" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_4_Tamil.png" group-title="Sports",Sony LIV Sports 4 Tamil
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1750,13 +1750,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_5_MOB/WDVLive/index.mpd?__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11ea8c4152bd55f19ecf2fcecaadf14d:e1cd78b9fc344ad20e873cff3c2354f0
-https://premiumplugx.net/stream?id=sonylivsports4kannada
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLivSports4Kan_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3530" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/UIPMPentathlonWC.png" group-title="Sports",UIPM Pentathlon World Cup
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59414fca13b95985ad38ba9074840a81:16e62faf7f2ef75112ebb98377a2a03e
-https://premiumplugx.net/stream?id=uipmpentathlonworldcup
+https://jiotvmblive.cdn.jio.com/bpk-tv/UIPMPentathlonWC_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="146" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="Infotainment",History TV18 HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1774,13 +1774,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetHDEng_MOB/WDVLive/index.mpd?_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e8a22e5e74d55b18b0489972713e73f7:fc935f741e48c832387f6b4ed1697ff1,541c5bee0fe156ad99754566e382f583:faddc0654d0f700c04cb7b388e98e10d
-https://premiumplugx.net/stream?id=animalplanetenglish
+https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetEng_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="463" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDEng.png" group-title="Infotainment",Discovery HD English
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b7e16611d68b5798ba187ad062e7d904:f71654afd246e35315e51b4863c9c1d6,5e555339bd1b5dadb083dc6468dec8de:b3e1f3a330fd307110f0f8128ed7b4b6
-https://premiumplugx.net/stream?id=discoveryhdenglish
+https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDEng_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="242" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Channel_Eng.png" group-title="Infotainment",Discovery English
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1957,7 +1957,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/TLCHDHindi_MOB/WDVLive/index.mpd?__hdnea_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d954a4206f475d6eba55fbdeaf01f808:65cd25d0d85af4e8434862913ddad2e6,9470433b6cad5675b22e3d1617f69937:4d96dd41fb60bf9dbd8473e7e7c1b482
-https://jiotvmblive.cdn.jio.com/bpk-tv/TLCHindi_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=tlchindi
 #EXTINF:-1 tvg-id="561" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Food_Food.png" group-title="Lifestyle",Food Food
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1991,7 +1991,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sanskar_MOB/WDVLive/index.mpd?__hdnea__=s
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7d25bf90860f570b826c75bf3115cfa8:1d5af8ddf2fa4be288121e14c40e2219,c49d7b805a915b78b120b82f25e95aa4:8dd9d10bc2520d2d78d812c56b68dbf0
-https://jiotvmblive.cdn.jio.com/bpk-tv/Arihant_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=dharmasandesh
 #EXTINF:-1 tvg-id="593" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sadhna.png" group-title="Devotional",Sadhna
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2027,19 +2027,19 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Disha_tv_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9090bce8ff425088aabb56d234546352:458a8fabb9fd8aa0dfd744168edf6eae,97ed989ece4658b78744c220d515d012:0ec64915be7e8d27c5dda03892cbbafd
-https://jiotvmblive.cdn.jio.com/bpk-tv/Ishwar_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=ishwartv
 #EXTINF:-1 tvg-id="602" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Paras_tv.png" group-title="Devotional",Paras tv
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ddd68934cf1654458ea72e1e07eeea14:69ca5a50f6ee2d5438a55a5a5174cdc4,9757191ac0515b81bd879f0bf60e41eb:821131d5662ebedac7f40fd675efdbbc
-https://jiotvmblive.cdn.jio.com/bpk-tv/Paras_tv_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=parastv
 #EXTINF:-1 tvg-id="608" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Shubhsandesh_TV.png" group-title="Devotional",Shubhsandesh TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3fe0db4ae288556b8be3cb6537da96f0:a45333da7a85e263930b9415cf6ab155,d3d7a7c9d9f355ac843151af10fff2a8:ebdc8c4871fa9630938bfc7dc7d79f42
-https://jiotvmblive.cdn.jio.com/bpk-tv/Shubhsandesh_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=shubhsandeshtv
 #EXTINF:-1 tvg-id="611" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Darshan_24.png" group-title="Devotional",Darshan 24
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2115,7 +2115,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Hare_Krsna_music_MOB/WDVLive/index.mpd?__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6b5a398201d154e2a6c154fa2134c893:0d7fcedf3c8fb765281e782824a91993,38dcbc9ae6c453b9b9e36eceea311350:c5e07d9185861ecc590ba1393ce29882
-https://jiotvmblive.cdn.jio.com/bpk-tv/Hare_Krsna_Pravachan_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=harekrsnapravachan
 #EXTINF:-1 tvg-id="1224" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/nimbarktv.png" group-title="Devotional",Nimbark TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -2125,13 +2125,13 @@ https://premiumplugx.net/stream?id=nimbarktv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2651fab1ea2452709ef3a8c352c7817f:695a4f7ba2911b13ec3178f8881dff42,ef728fddc3f45686945f137482fe3877:60998f703b16becaa3daa5de6bae4204
-https://jiotvmblive.cdn.jio.com/bpk-tv/Prarthana_Bhawan_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=prarthanabhawan
 #EXTINF:-1 tvg-id="1407" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sai_Leela.png" group-title="Devotional",Sai Leela
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6ccc0dec0e755eb4bfb41703ff7f783c:fc3760a0381bffcfda07fae9474a10ce,29088e332dc35856b7cc3952a52fddbe:5d94fc1cd041379772742963c0c51751
-https://jiotvmblive.cdn.jio.com/bpk-tv/Sai_Leela_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=saileela
 #EXTINF:-1 tvg-id="1426" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Santvani.png" group-title="Devotional",Santvani
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2650,7 +2650,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Swayam_Prabha_15_MOB/WDVLive/index.mpd?__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a1772289e5815901a1dcaa1cb12fb57b:70f3845a9d8c8f02b4219eeae19d7dba,c70ac857fa285aafa2f580b7a347b869:eb9748ac6449b93e63c5126441672019
-https://premiumplugx.net/stream?id=swayamprabha17
+https://jiotvmblive.cdn.jio.com/bpk-tv/Swayam_Prabha_17_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="997" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Swayam_Prabha_21.png" group-title="English",Swayam Prabha 21
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2662,13 +2662,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Swayam_Prabha_21_MOB/WDVLive/index.mpd?__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9c5bb5fdde185f47b1ead4561816c467:d140c18c5c922b72d50145c32f435929,44b58419734054a7a76813591bd96538:16438ab35b7bfbc0e2bfe9a3c2d2fa2a
-https://premiumplugx.net/stream?id=swayamprabha22
+https://jiotvmblive.cdn.jio.com/bpk-tv/Swayam_Prabha_22_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="999" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Swayam_Prabha_18.png" group-title="English",Swayam Prabha 18
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b067c063b4eb5e89958638c4a4d33ade:c00718f1ff913624331f1b3b080b7677,998f785b10385df6a3096d38a17cd8bb:036d867cf1d3132e5ed4fff712684f15
-https://premiumplugx.net/stream?id=swayamprabha18
+https://jiotvmblive.cdn.jio.com/bpk-tv/Swayam_Prabha_18_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1192" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Brit_Asia.png" group-title="English",Brit Asia
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2680,19 +2680,19 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Brit_Asia_MOB/WDVLive/index.mpd?__hdnea__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a2456d74dcca54e1864750444fb70737:c043a7172255be17a79240b9f25723d8,b6a6c5b383115bcd9141c203651f0607:23a51304a4ee84079693758e5235ccd9
-https://premiumplugx.net/stream?id=hidost
+https://jiotvmblive.cdn.jio.com/bpk-tv/Hi_Dost_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1315" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/HHDL.png" group-title="English",HHDL
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e0a647a2f085bddaf73cf2e1fa07ff7:5a501c809103142765233bd235d1845d,e239ecda47f754ea825a5c0f0b8b296a:5cfb7ad2a1bdf573503ecf52ea544130
-https://premiumplugx.net/stream?id=hhdl
+https://jiotvmblive.cdn.jio.com/bpk-tv/HHDL_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1338" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/RT_TV.png" group-title="English",RT India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7de653d13e6e5f5493f8d97b6624a3ac:6bcd9cfd76ba9d7a1582f1b9c01e5824,41f86d338d445c7198471c2843403dff:d6baf217fdec53b7308e5c291781c0d9
-https://premiumplugx.net/stream?id=rtindia
+https://jiotvmblive.cdn.jio.com/bpk-tv/RT_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1401" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Romedy_Now_HD.png" group-title="English",Romedy Now
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2710,7 +2710,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NHK_World_Japan_MOB/WDVLive/index.mpd?__h
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=749c44761ddd5e8c8a72eb87241d22ef:7e716d79d2f85d1ff08a189ccea339e5,eb1132161b2754a095b60c8448188d5c:cfd830aa233790ae39dc5224ff7ee177
-https://premiumplugx.net/stream?id=pmevidya11
+https://jiotvmblive.cdn.jio.com/bpk-tv/evidya_11_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1433" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/India_Science.png" group-title="English",India Science
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2722,7 +2722,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/India_Science_MOB/WDVLive/index.mpd?__hdn
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6fc7afc0d2d1507e852ff53dc28be5ce:e054b8888adc2d0e44cc17c7bd94f50a,8f443c6547785956b1c38101a41708e7:462993d860539bd6205aeea4028535c2
-https://premiumplugx.net/stream?id=historytv18
+https://jiotvmblive.cdn.jio.com/bpk-tv/History_TV18_SD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1516" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Yadagiri.png" group-title="English",DD Yadagiri
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2734,7 +2734,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD_Yadagiri_MOB/WDVLive/index.mpd?__hdnea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d1c306fc14f1510b99e37690f9805c9e:c29fb659078112edcc679ab2bc05735d
-https://premiumplugx.net/stream?id=birlabrainiacs
+https://jiotvmblive.cdn.jio.com/bpk-tv/Birla_Brainiacs_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1532" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/evidya_12.png" group-title="English",PM e Vidya 12
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2752,7 +2752,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Samachar_Today_MOB/WDVLive/index.mpd?__hd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6cd230db44b15705bdaa82a19bef4de9:a21f74df1148864e6c06b79c7370a09a,e0c9971226fc5954a200d1856335f0e0:a4180e0bec3781f11251cd2872c47fc5
-https://premiumplugx.net/stream?id=hornbilltv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Hornbill_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1780" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Hoopla_Kids_TV.png" group-title="English",HooplaKidz TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2776,24 +2776,24 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DA_News_Plus_MOB/WDVLive/index.mpd?__hdne
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3ee313214ee45b5aa45f0eb9bd104ca7:f77fc03961724a65bc06b5baef066d14,ced6f7f18190579a838dbf7508fa7d33:dc7c3411c4e373200d426716c05c8c65
-https://premiumplugx.net/stream?id=nltv
+https://jiotvmblive.cdn.jio.com/bpk-tv/NL_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2003" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/3_0_TV.png" group-title="English",3.0 TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5636bed59dd85ce58b898389f92a9aaf:6356ec7e15d50b8173343b627b15a4c3,e46bcab0a19e58da9cee4019c142fda1:a4ccde58fce527fa4e0445774fb93824
-https://premiumplugx.net/stream?id=30tv
+https://jiotvmblive.cdn.jio.com/bpk-tv/3_0_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2031" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Fashion_India.png" group-title="English",Fashion India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd929ede91a252538bba40fcbf6deca6:366df97cee194b2df51cd9a00a6dc983,2c3f42431383543492fe4948ad5fd5a4:a343c25361b66c09bf90c3fcc80e7dc3
-https://premiumplugx.net/stream?id=fashionindia
+https://jiotvmblive.cdn.jio.com/bpk-tv/Fashion_India_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2326" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Firstpost.png" group-title="English",Firstpost
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://premiumplugx.net/stream?id=firstpost
+https://jiotvmblive.cdn.jio.com/bpk-tv/Firstpost_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2327" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Lionsgate_Play.png" group-title="English",Lionsgate Play
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2811,13 +2811,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Wild_Earth_MOB/WDVLive/index.mpd?__hdnea_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4f7e19f0e9f15ecbb069b1380c0dd146:4115a1982ac666f8511282e468c1b65e,893f15c90e4d57f68700076c947856df:896fdf4a0d2a351d52c8a76a676f9d12
-https://premiumplugx.net/stream?id=gracetv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Grace_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2782" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ABC_Australia.png" group-title="English",ABC Australia
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d65564feefa3598eab39ab58363b7ea5:9670503e884064c8c83f445bd56fa628,a5cf07fdaa6051e3a687cf7d6a87e84f:3991a23e4d4e14b9bb5b6182f6c54ed4
-https://premiumplugx.net/stream?id=abcaustralia
+https://jiotvmblive.cdn.jio.com/bpk-tv/ABC_Australia_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2854" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/KCM.png" group-title="English",KCM
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -2845,25 +2845,25 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SachBedhadak_MOB/WDVLive/index.mpd?__hdne
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c30bcdc3e92f5a0590c94eb6d14241d2:18693de2856884dd5cc4c6d18a715f79
-https://premiumplugx.net/stream?id=smritipatratv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Smriti_Patra_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3110" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SB_News_24x7.png" group-title="English",SB News 24x7
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=718deb0f9e7f57f2a00f51b4e1ef7f62:ae5814ebfacb93470b061e962a769af0
-https://premiumplugx.net/stream?id=sbnews24x7
+https://jiotvmblive.cdn.jio.com/bpk-tv/SB_News_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3111" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ATV_INDIA_NEWS.png" group-title="English",ATV India News
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0c9ca5c84912589e9a10f5b47f9ebfed:580e58e15edc39f420e70ad475dcb223
-https://premiumplugx.net/stream?id=atvindianews
+https://jiotvmblive.cdn.jio.com/bpk-tv/ATV_INDIA_NEWS_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3113" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jk_Samachar_24x7.png" group-title="English",Jk Samachar News 24x7
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8f9569cc299656f98aead26746750ed9:55b05a6d5f4114c3ae63ec8cf1595e6e
-https://premiumplugx.net/stream?id=jksamacharnews24x7
+https://jiotvmblive.cdn.jio.com/bpk-tv/Jk_Samachar_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3118" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_SWAYAM_PRABHA_23.png" group-title="English",DD Swayam Prabha 23
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3259,7 +3259,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Voice_TV_Urdu_MOB/WDVLive/index.mpd?__hdn
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fbdcc0f34c1557ff99e6d43c9a677c7b:fbeaa115b5793a04fe66054b5d48bc46
-https://jiotvmblive.cdn.jio.com/bpk-tv/ATN_Samachar_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=atnsamachar
 #EXTINF:-1 tvg-id="3260" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sanatan_Sandesh.png" group-title="English",Sanatan Sandesh TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3277,7 +3277,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Samrat_News_TV_MOB/WDVLive/index.mpd?__hd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e51b1be2f92750b29c8a604271fab56c:a22b8e9c171a44206da9ef543481fcc1
-https://jiotvmblive.cdn.jio.com/bpk-tv/Nation_Star_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=nationworldnews
 #EXTINF:-1 tvg-id="3268" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nation_NE.png" group-title="English",Nation NE
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3289,7 +3289,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nation_NE_MOB/WDVLive/index.mpd?__hdnea__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a770b081e1df5d0c91d9fcd28f09d882:7545796096fee7e52ade8d0f67d7603a,b1ebb13d190253bea30db648998ddda0:605845b32b89b230da297cc93c929cfb
-https://jiotvmblive.cdn.jio.com/bpk-tv/OM_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=omtv
 #EXTINF:-1 tvg-id="3280" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Soochna_India.png" group-title="English",Soochna India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3337,13 +3337,13 @@ https://premiumplugx.net/stream?id=anandtv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e4afc90fd7c056c9a5dce34ce32858bc:bf56b476b760887c937d5636ac4f82f1,d99aae474ef95c069b3485b58ae70195:6234cefe9e1b244a8cf7effc21c02433
-https://jiotvmblive.cdn.jio.com/bpk-tv/Mahotsav_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=mahotsavtv
 #EXTINF:-1 tvg-id="3299" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News_Plus_24x7.png" group-title="English",News_Plus_24x7
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6f6ec0c8d1f0599d9978edeaa8ef85d9:9e0fc109fab938c850ae5d04a0abb7fe
-https://jiotvmblive.cdn.jio.com/bpk-tv/News_Plus_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=newsplus24x7
 #EXTINF:-1 tvg-id="3310" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/MNS_News.png" group-title="English",MNS News
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3355,7 +3355,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/MNS_News_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5a4448a9ce7555c9895e2851544dbf3c:b208816bb4c689e76f20cef33fa83c91
-https://jiotvmblive.cdn.jio.com/bpk-tv/Gj_Desi_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=gjdesinews
 #EXTINF:-1 tvg-id="3100" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture_HD.png" group-title="Marathi",Star Pravah Picture HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3373,7 +3373,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Marathi_HD_MOB/WDVLive/index.mpd?_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=82d817d4bd38573dae2724892ca8ab36:a36984c5a03ff86b48bfcc30ac3c1f06,4f7dd27e70ca5bd88109d042e311d1ae:3114c7e3291f3459ea06c6bf983be18b
-https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Marathi_SD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=colorsmarathi
 #EXTINF:-1 tvg-id="441" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/9xjhakaas.png" group-title="Marathi",9x Jhakaas
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -3405,7 +3405,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ABP_Majha_MOB/WDVLive/index.mpd?__hdnea__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2011223334ad5342938ebbaf464348a8:62920e61352b8084256086777fbdb012,a915e0e85b3c5f07932b97a78039b2cf:72e1866c1fbbbf83b9fb2598e67b12ac
-https://jiotvmblive.cdn.jio.com/bpk-tv/TV9_Maharashtra_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=tv9maharashtra
 #EXTINF:-1 tvg-id="691" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Saam_Tv.png" group-title="Marathi",Saam Tv
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3429,7 +3429,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sangeet_Marathi_MOB/WDVLive/index.mpd?__h
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=902efc6a6ffc5fcaa2dd980f6b1b0ee2:156ea10a98235daeb6bf41ce079e6142,5af68d83452c569fbcf975e2cdfb52cf:e6b3c7dbf9408204df07e1e90864c8cb
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyMarathi_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=sonymarathi
 #EXTINF:-1 tvg-id="1273" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Gomantak_TV.png" group-title="Marathi",Gomantak TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3453,13 +3453,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Mar_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c329e1a4429c525cad86d4346efcd68a:7c21c2f9cddaa5c084bf1d5b02fb4610
-https://jiotvmblive.cdn.jio.com/bpk-tv/Sonic_Marathi_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=sonicmarathi
 #EXTINF:-1 tvg-id="1394" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jai_Maharashtra.png" group-title="Marathi",Jai Maharashtra
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=898c7ba9316a5014a2fa7346763d0628:49e1ec314be646289c4d689b2038d090,44dd1816bcb2519e945a5d2bc88db680:9be00f6cff17d5d4bb6a979d1bac35f3
-https://jiotvmblive.cdn.jio.com/bpk-tv/Jai_Maharashtra_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=jaimaharashtra
 #EXTINF:-1 tvg-id="1452" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Shemaroo_MarathiBana.png" group-title="Marathi",Shemaroo MarathiBana
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3481,7 +3481,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Pudhari_News_MOB/WDVLive/index.mpd?__hdne
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a732620fdf9d51b5ba6e500f7e0e88e3:8544e8d3d6438caeba1d75d267c51a12,2d3ebdd3d21a5dcb8f08ca9ddfb5c7fa:27378323242a64362a7f95fc35434f6b
-https://jiotvmblive.cdn.jio.com/bpk-tv/Pogo_Mar_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=pogomarathi
 #EXTINF:-1 tvg-id="3095" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_Marathi.png" group-title="Marathi",NDTV Marathi
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3847,7 +3847,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Telugu_Naaptol_MOB/WDVLive/index.mpd?__hd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5eb089bc8e175fa994a03a5fbdb6e30e:655eefa0a2dbd8b492ad5f26ccab98c4,7eaf6f312ca85c80a0c13bcd6f3ccc47:4f616350731998939aded7ac75defb70
-https://premiumplugx.net/stream?id=discoverykidstelugu
+https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryKidsTel_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="443" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_HD.png" group-title="Malayalam",Asianet HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3859,7 +3859,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_HD_MOB/WDVLive/index.mpd?__hdnea_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3fd9e798dd0c56d793d386a4e2e4ab81:79330f26da166a91847ff715b06e341f,2db67b24e71b54f79ff70e122c3805f5:a505b14137450130a361b86887958bb2
-https://premiumplugx.net/stream?id=asianetmovieshd
+https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_Movies_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="844" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Mazavali_Manorama_HD.png" group-title="Malayalam",Mazhavil Manorama HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3877,7 +3877,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Mazhavil_Manorama_MOB/WDVLive/index.mpd?_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ccf7b11c69f95d87b8934635a0ccc6fc:89e60cf27f8fd25b688127c48d8a1f98,41f6e08f70a05d39854a77dc87550752:7549d81bac635bef4ad8bd36eb1dc322
-https://premiumplugx.net/stream?id=sunsuryahd
+https://jiotvmblive.cdn.jio.com/bpk-tv/Surya_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3431" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDMal.png" group-title="Malayalam",Discovery HD Malayalam
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3895,25 +3895,25 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDMalayalam_MOB/WDVLive/index.mpd?__hdn
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3534f16b79d25537b0ea3b7cfbf2f87d:8178e71d3b7430ea1b49ae40f266bece,1992c0f4817c5790b4ed5aebe6b217ff:f0bbcf00f668ecdbdb19cf74edf58e78
-https://premiumplugx.net/stream?id=cartoonnetworkmalayalam
+https://jiotvmblive.cdn.jio.com/bpk-tv/CNMalayalam_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="180" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_News.png" group-title="Malayalam",Asianet News
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=df8760e3b5365c728f0aea3ae61dbbf5:6b4f9ffad0dd82180e1714877898e385,161bea876a10504084d9ff848b1f1099:27491973f1e6c27f853c0fc59f188a5e
-https://premiumplugx.net/stream?id=asianetnews
+https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1139" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_Plus.png" group-title="Malayalam",Asianet Plus
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8aec62d0dea655ca87b45f8bbe7fbf09:3ff174d0c0aba756146d8899427af1af,2b8ab721c93d53b19a035ffd758de4ed:20ec73dac37f63b1461a312016374c00
-https://premiumplugx.net/stream?id=asianetplus
+https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="465" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jaihind_tv.png" group-title="Malayalam",Jaihind tv
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2fb6e774430055e3b8cc69e147ad414f:23b1d8940d15aebed971b5525985ac21,bb1fbeba6f2e548ca10ca5cf4f5b6c8e:91c4e12ecaef3307d7a2dcd26cfd23d2
-https://premiumplugx.net/stream?id=jaihindtv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Jaihind_tv_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="194348" tvg-logo="https://img.media.jio.com/tvpimages/24/20/300428_1774376219128_l_medium.jpg" group-title="Kids",Kochu TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -3923,7 +3923,7 @@ https://premiumplugx.net/stream?id=kochutv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b622588afe4556a28a1b5638b2b3858c:513f69d86f1ca86ba3a59435903f602b,1019457985a658d4be42d8f4d99144cf:47185976c82655a26b6f8ca73f2733e4
-https://premiumplugx.net/stream?id=kaumudytv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Kaumudy_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="606" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Shalom.png" group-title="Malayalam",Shalom
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3941,7 +3941,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Flower_TV_MOB/WDVLive/index.mpd?__hdnea__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4a0756f266ce51b0a548ca649cbe239d:40acdbcab13ee0a1de8a3831c17c1bfb,a3de9540d38a5387870d49ea0673e873:e87485d5f813ce1bd1574ad108e43cbc
-https://premiumplugx.net/stream?id=rajnewsmalayalam
+https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_News_Malayalam_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="662" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Manorama_News.png" group-title="Malayalam",Manorama News
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3953,13 +3953,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Manorama_News_MOB/WDVLive/index.mpd?__hdn
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=58df0f7d11515384a4fe4f537cbf15b9:2a7cd6104ffc2a2eb85f2786c9d450b7,0b4ea6e1884d5291a47493dfa2c797ae:06d80b2af419ddba09b49a182620ced2
-https://premiumplugx.net/stream?id=ddmalayalam
+https://jiotvmblive.cdn.jio.com/bpk-tv/DD_Malayalam_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="710" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Kairali_TV.png" group-title="Malayalam",Kairali TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f9b495ca880256fea34eeb8a3ecc8584:0374ec649df491bf0b319f5732497138,1587457e701452b99de1405b538c38f5:390434686fffa421c467cd43a8e7dce7
-https://premiumplugx.net/stream?id=kairalitv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Kairali_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="723" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Amrita_TV.png" group-title="Malayalam",Amrita TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3995,7 +3995,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Surya_Music_MOB/WDVLive/index.mpd?__hdnea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b1f8b9fe198d55a09997a101b01f6ce6:3b06040f3ab9148a13175eca3bdbe662,db22c130e4ec50da9ba832b553a4a21f:9ddf80176c8a0c6081be1e9611f46797
-https://premiumplugx.net/stream?id=mathrubhuminews
+https://jiotvmblive.cdn.jio.com/bpk-tv/Mathrubhumi_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="786" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Kappa_TV.png" group-title="Malayalam",Kappa TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4025,13 +4025,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Media_One_TV_MOB/WDVLive/index.mpd?__hdne
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=84e604a0cb5a53bb879e56cfc970388a:256f184e46a549424116aac3860ae85d,ce4396e4e0485b26b20d107ebb89b6f5:01450ee2f549834cf2f342e895e8de4f
-https://premiumplugx.net/stream?id=propextv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Propex_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1250" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/TWENTY_FOUR_NEWS.png" group-title="Malayalam",Twenty Four News
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1f4e4aee7c3e55c0b574b04dbd74aae7:d78ca1bcb878e21357c2a77ef9036a25,cabf61cdb6ca5531a1591c0faf111f7a:1b0484a77c1911d238f4e03119f4c6c9
-https://premiumplugx.net/stream?id=twentyfournews
+https://jiotvmblive.cdn.jio.com/bpk-tv/Twenty_Four_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1340" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Malayalam.png" group-title="Malayalam",Nick Malayalam
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4534,7 +4534,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Tam_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5951e7428ec057219ca06dbf8ceeed9e:b9957011a4b3ca617cdc2a39f5191401,254ba4c034cb537d9085f61891e990fc:dd5c64cd692b24b84e90d832be3c6e11
-https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryKidsTam_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=discoverykidstamil
 #EXTINF:-1 tvg-id="194390" tvg-logo="https://img.media.jio.com/tvpimages/50/19/304154_1777558002446_l_medium.jpg" group-title="Kids",Chutti TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -4544,13 +4544,13 @@ https://premiumplugx.net/stream?id=chuttitv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e82ce1cb3e6a578a9950f68d4c920c76:649adf17566f5f16f48380aa7dcc6823,c5c791b622e758b2a2dd15f6c7eef0c6:c4b4bdcb9d3d10baebf3d2921aa14c46
-https://jiotvmblive.cdn.jio.com/bpk-tv/Discovery_Channel_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=dtamil
 #EXTINF:-1 tvg-id="603" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nambikkai.png" group-title="Tamil",Nambikkai
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=84b0b8567ef251a29c0b5f86135902d7:998856bcaab021352874d1d96c52aeb9,4b09c775a0df55eaa5c31c815a4e38dd:223b2190ec4bc8049a88e410d63d0127
-https://jiotvmblive.cdn.jio.com/bpk-tv/Nambikkai_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=nambikkai
 #EXTINF:-1 tvg-id="1511" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Tamil_Nadu_NW18.png" group-title="Tamil",News18 Tamil Nadu.
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -4598,7 +4598,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_Digital_Plus_MOB/WDVLive/index.mpd?__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=776cbc55afea5d38a4dba28cc4d2a327:6aeb5412d96018a5d0bddff2f6e5bf28,48c0850496fd5d2aaa164156fb95d55a:7d3b4b4b5ff94754c8f0251cd6e5c798
-https://jiotvmblive.cdn.jio.com/bpk-tv/Polimer_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=polimertv
 #EXTINF:-1 tvg-id="707" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Raj_TV.png" group-title="Tamil",Raj TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4620,7 +4620,7 @@ https://premiumplugx.net/stream?id=adithyatv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=511c2a9720115eda93b4a5bb754effed:82ada6f74512aa2acf8e73d486fe5d9e,191e8976bb3e550dba519adc1db0db19:f365aa651e5050d035d8e6197ddd0a36
-https://jiotvmblive.cdn.jio.com/bpk-tv/DD5_Podhigai_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=dd5podhigai
 #EXTINF:-1 tvg-id="727" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vasanth_TV.png" group-title="Tamil",Vasanth TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4638,7 +4638,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_Musix_MOB/WDVLive/index.mpd?__hdnea__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=03695daf557c50ad8e34bec0bf5a1119:c55f1b21cea2377fa5b023534b016f90,3f5db311535350c9a719b5b143ee5891:f77c15699924f37ffe98e0eac8a1b05f
-https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_News_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=rajnews24x7
 #EXTINF:-1 tvg-id="796" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Peppers_TV.png" group-title="Tamil",Peppers TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4650,7 +4650,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Peppers_TV_MOB/WDVLive/index.mpd?__hdnea_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6b216d40403a5c6ca4e6568d520b059b:e698d0436792d224ee60d3fe966ab680,e83ace8818bd51a7b86ac567438f09d4:2399b0e5c75c8bb6860e16f912c854c7
-https://jiotvmblive.cdn.jio.com/bpk-tv/Tunes_6_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=tunes6
 #EXTINF:-1 tvg-id="814" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Travel_XP_Tamil.png" group-title="Tamil",Travelxp Tamil
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4680,7 +4680,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Thanthi_TV_MOB/WDVLive/index.mpd?__hdnea_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5cff18aa7115959a84233b796b5cea2:14124a3d8f47d490140e125863939a8b,f71f4bbc3358546284bc23291a07e0d9:e54f2310da33a98b3f1fc3ca1bf7e4b8
-https://jiotvmblive.cdn.jio.com/bpk-tv/Madhimugam_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=madhimugamtv
 #EXTINF:-1 tvg-id="857" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vendhar_TV.png" group-title="Tamil",Vendhar TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4720,7 +4720,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Kalaignar_TV_MOB/WDVLive/index.mpd?__hdne
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5297363db0b95d4d9b12e8e6028ee67f:578c3df2599289abc14e1d35bed04f64,7a3d240fa9d45ced89c8e5cfb31a9338:514b645db056727657e98fc045c1933a
-https://jiotvmblive.cdn.jio.com/bpk-tv/Kalaignar_Seithigal__MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=kalaignarseithigal
 #EXTINF:-1 tvg-id="1255" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aastha_Tamil.png" group-title="Tamil",Aastha Gujarati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4938,19 +4938,19 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ctvn_Akd_Plus_MOB/WDVLive/index.mpd?__hdn
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dcd89068e70155fe9a0499897363e1a0:ff2479f4865a5cac5e7a50d134b4c546,a310de0ee7ee559fa0bd8ba9b6e8dbcc:91d591fb4f7dd6b2a4a9dbb14e7a6a02
-https://premiumplugx.net/stream?id=kolkatatv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Kolkata_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1341" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Bangla.png" group-title="Bengali",Nick Bangla
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=edcb479f1e5b5b4fa263b602faaad9a2:5df3042f0c01b7cf53ce88d15c0671cd
-https://premiumplugx.net/stream?id=nickbangla
+https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Ben_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1345" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sonic_Bangla.png" group-title="Bengali",Sonic Bangla
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5d26427bf9a85808bd34848fa7ae1f8a:aac720bb73a9db2b2cb64763d5f8942b
-https://premiumplugx.net/stream?id=sonicbangla
+https://jiotvmblive.cdn.jio.com/bpk-tv/Sonic_Bangla_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1561" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sristi_TV.png" group-title="Bengali",Sristi TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -5014,12 +5014,12 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/U_Bangla_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8b454c0cd37b5adbb34194b52a37618f:12681f9ea2ba22044b515ab45ef075fb
-https://premiumplugx.net/stream?id=globetv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Globe_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2228" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Samay_Kolkata.png" group-title="Bengali",Samay Kolkata
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://premiumplugx.net/stream?id=samaykolkata
+https://jiotvmblive.cdn.jio.com/bpk-tv/Samay_Kolkata_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="2354" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Friends_TV.png" group-title="Bengali",Friends TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -5061,13 +5061,13 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Maya_Tv_MOB/WDVLive/index.mpd?__hdnea__=s
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=07bfc21706655d8bb26440cbbebc8c7f:f881e72b9a91deb29096e0807e5a93ca
-https://premiumplugx.net/stream?id=banglajago
+https://jiotvmblive.cdn.jio.com/bpk-tv/Bangla_Jago_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3185" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Kolkata_News.png" group-title="Bengali",Kolkata News
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=04f46cfbbcdd5a03b5934f109aff4473:a5ff2723a24775cfbb59ecb426a5846a
-https://premiumplugx.net/stream?id=kolkatanews
+https://jiotvmblive.cdn.jio.com/bpk-tv/Kolkata_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3317" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="Bengali",Zillar Barta
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -5125,7 +5125,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/R_Bangla_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e0d582626d9555ef831d742b100794dd:c4c7bbf842b543e17a9ad6483eef96a7,51be318f66c75a02a764dce57da90143:1295fe8fe0cbed4f6ad495e2509f7f47
-https://premiumplugx.net/stream?id=starsuvarnahd
+https://jiotvmblive.cdn.jio.com/bpk-tv/Suvarna_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="689" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeKannada.png" group-title="Kannada",Zee Kannada
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -5666,7 +5666,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nandighosha_MOB/WDVLive/index.mpd?__hdnea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=877e6c00d1d351c99bdf48dc2559b8fe:e6a2e9b3aebaa13886ddb40b2ffd6254,6d0ce87978b058e2beabeadb691f57c3:58e2868a7525f2dd65e58c26a68753a1
-https://jiotvmblive.cdn.jio.com/bpk-tv/Argus_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=argusnews
 #EXTINF:-1 tvg-id="1692" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Badakhabar.png" group-title="Odia",Badakhabar
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -5696,7 +5696,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sidharth_Bhakti_MOB/WDVLive/index.mpd?__h
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd23efed52a05edfbc818c3720b4eac6:2d6a1282da1f3796cff4352554c2ba28,1d8f22e31be75d3f87cf65c760e45a33:c4442a86878d7ac9613f65cf0888d662
-https://jiotvmblive.cdn.jio.com/bpk-tv/Jay_Jagannath_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=jayjagannath
 #EXTINF:-1 tvg-id="3267" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Kiran.png" group-title="Odia",Star Kiran
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -5756,7 +5756,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/4_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4b0205f8e0885c06a2d77832bb634c31:5df380f5f805e9657b9943c4cfdb9483,b9f73587938a54f6b7b3d3486adf1dcf:0ffc056874050a36418f56171614e073
-https://jiotvmblive.cdn.jio.com/bpk-tv/Tehzeeb_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=tehzeebtv
 #EXTINF:-1 tvg-id="1500" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18_Urdu_NW18.png" group-title="Urdu",News18 Urdu.
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -5830,7 +5830,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Assam_Talks_MOB/WDVLive/index.mpd?__hdnea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc470917c9e55164ac105245dae35f27:ca3d030b172aa2c4df922e1744b79405,f7c559d27e9550cb8392b954f10acc94:585398172c3863582d3b8fb52a838af4
-https://jiotvmblive.cdn.jio.com/bpk-tv/Jonack_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=jonack
 #EXTINF:-1 tvg-id="908" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Indradhanu.png" group-title="Assamese",Newslive Bangla
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -5842,31 +5842,31 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Indradhanu_MOB/WDVLive/index.mpd?__hdnea_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d6bb66582e625a04a57536780764ddb8:85c6bf51a54fa2acbdb52124254e29aa
-https://jiotvmblive.cdn.jio.com/bpk-tv/TIME8_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=time8
 #EXTINF:-1 tvg-id="1733" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ND24.png" group-title="Assamese",ND 24
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b901f8ae1c8d5d2bb9611d0d28c461c4:b577a931ef6ffccf5d450d59b3382c0b,7654440397895e969ec52c8395e8eaa0:c3d3d779bbdc6c750b1b0f8d2dec8e1a
-https://jiotvmblive.cdn.jio.com/bpk-tv/ND24_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=nd24
 #EXTINF:-1 tvg-id="1757" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/NK_TV.png" group-title="Assamese",NK TV Plus
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5db178d15ea5e5bb05072d1e126e865:d059d0fb9aa5a1256497085d5c070399,733a3177e0ad5620844e113fd8324a51:7ce10a0f4d79de70bf52b90b7d62fc48
-https://jiotvmblive.cdn.jio.com/bpk-tv/NK_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=nktvplus
 #EXTINF:-1 tvg-id="2022" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asom_Live_24.png" group-title="Assamese",Asom Live 24
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=95441a713eff50b6aa29b7f7d60b2662:e06f84c63a1ae7a740847ad2d4276d70,c14af01ea41f543796b906e40272d633:2e630b08091e07b8d1167ff066a587bd
-https://jiotvmblive.cdn.jio.com/bpk-tv/Asom_Live_24_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=asomlive24
 #EXTINF:-1 tvg-id="2435" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Spondon.png" group-title="Assamese",Spondon
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c564f6aac21156fbb977f0759f6484e9:1ae7dabeddb88cb70eecc4c6d7a98787,d4c56be7dbf556479a703598830b5944:0edc2f538c260182962baa2c0c0ce33a
-https://jiotvmblive.cdn.jio.com/bpk-tv/Spondon_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=spondon
 #EXTINF:-1 tvg-id="2759" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_North_East.png" group-title="Assamese",DD North East
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -5950,7 +5950,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/France_24_MOB/WDVLive/index.mpd?__hdnea__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=714b712905915204b6f9d7533f055c45:77d030882c07d5d82cca366a34c2bcd0
-https://premiumplugx.net/stream?id=test11hd
+https://jiotvmblive.cdn.jio.com/bpk-tv/TEST11_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1736" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Luxe_TV.png" group-title="Unknown",LUXE TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -5966,7 +5966,7 @@ https://premiumplugx.net/stream?id=firstpostnw18
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=072d567a75ea571091e0a794090fb84d:d792fed43f425a2136017b4811388ff7
-https://premiumplugx.net/stream?id=nationaltvindia
+https://jiotvmblive.cdn.jio.com/bpk-tv/National_Tv_India_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3107" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/bhakhtisiri.png" group-title="Unknown",Bhakthi Siri
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -5988,7 +5988,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Bloomberg_Originals_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=efe0bea2a5575fde901821a53c7e7d4a:d24d31c25d82dc5a25138ed83644e298,94788411af195772948213f42463666b:cec5a8409978ca8ecf9177aa4522644e
-https://premiumplugx.net/stream?id=bloombergtv
+https://jiotvmblive.cdn.jio.com/bpk-tv/Bloomberg_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3201" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/sanatv.png" group-title="Unknown",Sana TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -6092,7 +6092,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NE_Bharat24_MOB/WDVLive/index.mpd?__hdnea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1b20af57b993548b90c76cdf18025356:32d32fea320195222095864f1e73f906,f8ef10c46281548cb472c5468534c007:5e77aa5e5f2e2aa7f46d3c5606352654
-https://premiumplugx.net/stream?id=fast1
+https://jiotvmblive.cdn.jio.com/bpk-tv/Fast1_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="3356" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/suriyantvtamil.png" group-title="Unknown",Rock TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -6362,7 +6362,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeZing_MOB/WDVLive/index.mpd?__hdnea__=s
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3ab69ae0246c5327a0bd0cacf2997c1f:818b8a902ffc605cd06433edf3cb0517,2224c1f1f9e9578289e7d0bf986b0577:a4465c11ba75d18e72f885fcda66e12f
-https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBangla_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=zeebangla
 #EXTINF:-1 tvg-id="628" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTamil.png" group-title="Tamil",Zee Tamil
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -6538,7 +6538,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_MOB/WDVLive/index.mpd?__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14bce2c96749583291fcde495c778fc1:8ceaf109584f7fbf603ef3973c605f9e,1aeeb872db80525ebf273e5da62d566f:417716b3432d4c4177dc5e4807727c49
-https://premiumplugx.net/stream?id=starsportskhel
+https://jiotvmblive.cdn.jio.com/bpk-tv/StarSportsKhel_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="415" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmolCinema.png" group-title="Movies",Zee Anmol Cinema
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -6554,7 +6554,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/index.mpd?__hd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=74bc2ffdda0558518079fb514f867210:a3a6004b1d070f9e612c4fef11065a75,7ad770a955cb540ea847f7586b2c49fa:798d0d6955a42c23acc2da46086a76ff
-https://premiumplugx.net/stream?id=zeetvhd
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTVHD_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1125" tvg-logo="https://img.media.jio.com/tvpimages/11/79/302083_1792368889710_l_medium.jpg" group-title="Movies",Star Gold
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -6566,7 +6566,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_MOB/WDVLive/index.mpd?__hdnea__
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5030e6e91a03565cbda3ad7af47b04a2:da7417f32c7c0b3a0f6fd8d2b031b7e2,1d48096dd5415f1b93dd744c3ea3a576:7069c4f83d6d081dc565a175d8751504
-https://premiumplugx.net/stream?id=stargold2
+https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_2_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="252" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_Cinema.png" group-title="Movies",ETV Cinema
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -6618,7 +6618,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ETV_Plus_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=bffa1ba8acef54f48e6a3d44179a4a43:7b8bbc00380383ef7b29540a2f9b91ef,08370070d5215866bccdb7f9a95527f4:a9bdee3f186a6cf40cbe8d5276a4edb0
-https://premiumplugx.net/stream?id=apnnews
+https://jiotvmblive.cdn.jio.com/bpk-tv/APN_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
 #EXTINF:-1 tvg-id="1151" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/rangmanchtv.png" group-title="Entertainment",Rangamanch
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -7018,7 +7018,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NDTVMPCG_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=432e104348cb523bb929174844065ecc:2c7789d1cdfcd10c9c4ad462b0efac23,4382fca0881156a09f445d8127c17516:f2ce5c15b450f0765e46e64b490d6c5f
-https://jiotvmblive.cdn.jio.com/bpk-tv/NDTVRajasthan_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=ndtvrajasthan
 #EXTINF:-1 tvg-id="3623" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/MantraTV.png" group-title="Devotional",Mantra TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -7030,7 +7030,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/MantraTV_MOB/WDVLive/index.mpd?__hdnea__=
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b1730c3bb4df5c5cb86cdb0b886835f9:729e65bbd9ec226052084abcdaca28aa,ab92e2a2d9de5e80bc7ba0e41b209616:838f3a6c7311f92a213f4287436682d3
-https://jiotvmblive.cdn.jio.com/bpk-tv/RBusiness_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=rbusiness
 #EXTINF:-1 tvg-id="3626" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Globetrotter.png" group-title="Lifestyle",Globetrotter
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -7048,7 +7048,7 @@ https://premiumplugx.net/stream?id=samuraivsninja
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9c39c9108aa856d2a42b6016e6eed9f1:7b8045f435bd7260517c57dd555c93f7,3af4c6f59e0958a388264fb697620295:3f191943b12e35b447d86e0da1a109aa
-https://jiotvmblive.cdn.jio.com/bpk-tv/VenusMovies_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=venusmovies
 #EXTINF:-1 tvg-id="3630" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ABPNadu.png" group-title="News",ABP Nadu
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -7074,7 +7074,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Movies_MOB/WDVLive/index.mpd?__hdnea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5c6c72b05a25df8a392402c175b04d2:ed4a495707d83d2753f2ace4e9aa9a5a,b883222729715ffb895df74defd0a66a:14ada9c965486c42fb7f1f9262f7fe39
-https://jiotvmblive.cdn.jio.com/bpk-tv/National_Geographic_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=nationalgeographic
 #EXTINF:-1 tvg-id="1127" tvg-logo="https://img.media.jio.com/tvpimages/49/44/302082_1753203942225_l_medium.jpg" group-title="Entertainment",Star Bharat
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -7086,7 +7086,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Bharat_MOB/WDVLive/index.mpd?__hdnea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1e4a51364a835a7680d740647001f368:524c1d3c1ab051bc27ae1e64a1e11db7,fe142d5ce16a5ce0b3e78b8628f2f750:f40948d6a2db61d8dae998bfeacd523d
-https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1798575967~exp=1798662367~acl=/*~hmac=899c9ab1b9c78a6ca2bda19149ea233ecec151b5dd0fe43b896edbf2449ee03a
+https://premiumplugx.net/stream?id=starplus
 #EXTINF:-1 tvg-id="1121" tvg-logo="https://img.media.jio.com/tvpimages/80/61/302090_1792931445062_l_medium.jpg" group-title="Entertainment",Star Pravah
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
